@@ -1,2 +1,2 @@
-# Python Log Toolkit
+# Log Toolkit
 TBA
